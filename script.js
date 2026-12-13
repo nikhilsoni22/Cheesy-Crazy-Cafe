@@ -119,15 +119,6 @@ document.querySelectorAll("[data-go]").forEach((card) => card.addEventListener("
   $("#menu").scrollIntoView({ behavior: "smooth" });
 }));
 
-/* ---------- Scroll reveal ---------- */
-const observer = new IntersectionObserver((entries) => entries.forEach((entry) => {
-  if (entry.isIntersecting) {
-    entry.target.classList.add("visible");
-    observer.unobserve(entry.target);
-  }
-}), { threshold: 0.12 });
-document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
-
 /* ---------- Init ---------- */
 const track = $("#marquee");
 track.innerHTML += track.innerHTML; // seamless loop

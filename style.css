@@ -100,9 +100,8 @@ h1, h2, h3 { font-family: var(--head); color: var(--brown); line-height: 1.15; }
 .cat-card h3 { font-size: 1.25rem; }
 .cat-card span { color: var(--muted); font-size: .9rem; }
 
-.reveal { opacity: 0; transform: translateY(30px); transition: opacity .6s, transform .6s; }
-.reveal.visible { opacity: 1; transform: none; }
-.cat-card.visible:hover, .feature.visible:hover { transform: translateY(-8px); }
+.cat-card, .feature { transition: transform .25s; }
+.cat-card:hover, .feature:hover { transform: translateY(-8px); }
 
 /* Offers */
 .offers { background: #2b170c; }
@@ -202,5 +201,4 @@ h1, h2, h3 { font-family: var(--head); color: var(--brown); line-height: 1.15; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-  .reveal { opacity: 1; transform: none; }
 }
