@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cheesy Crazy Cafe | Happiness Inside</title>
+  <meta name="description" content="Cheesy Crazy Cafe - vegetarian cafe for burgers, pizza, pasta, Chinese, coffee and shakes. Dine-in, takeaway and delivery.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Playfair+Display:wght@500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#home" class="logo">
+        <span class="logo-mark">🧀</span>
+        <span>Cheesy Crazy <b>Cafe</b></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#offers">Offers</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#visit">Visit Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill"><span class="veg-dot"></span> 100% Vegetarian · Vegan options</span>
+          <h1>Extra cheese,<br>extra <em>happiness.</em></h1>
+          <p class="lead">Loaded burgers, cheesy pizzas, desi Chinese, thick shakes and great coffee, all under one bright yellow roof.</p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-dark">Explore Menu</a>
+            <a href="#offers" class="btn btn-outline">Today's Offers</a>
+          </div>
+          <div class="live-offer" id="liveOffer" hidden>
+            <span class="pulse"></span>
+            <div>
+              <small id="liveLabel">Live offer right now</small>
+              <strong id="liveText"></strong>
+            </div>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="images/storefront.jpg" alt="Yellow storefront of Cheesy Crazy Cafe decorated with balloons">
+          <span class="float-tag tag-top">🍕 Happiness Inside</span>
+          <span class="float-tag tag-bottom">☕ Great coffee &amp; tea</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marquee">
+        <span>Dine-in</span><span>Takeaway</span><span>Delivery</span><span>No-contact delivery</span><span>Free Wi-Fi</span><span>Live music</span><span>Free parking</span><span>Pet friendly</span>
+      </div>
+    </div>
+
+    <!-- CATEGORIES -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">What are you craving?</span>
+          <h2>Crowd favourites</h2>
+        </div>
+        <div class="cat-grid">
+          <button class="cat-card reveal" data-go="burgers"><img src="images/burger.jpg" alt=""><h3>Burgers</h3><span>from ₹79</span></button>
+          <button class="cat-card reveal" data-go="pizza"><img src="images/pizza.jpg" alt=""><h3>Pizza</h3><span>from ₹159</span></button>
+          <button class="cat-card reveal" data-go="pasta"><img src="images/pasta.jpg" alt=""><h3>Pasta</h3><span>from ₹169</span></button>
+          <button class="cat-card reveal" data-go="chinese"><img src="images/chinese.jpg" alt=""><h3>Chinese</h3><span>from ₹109</span></button>
+          <button class="cat-card reveal" data-go="fries"><img src="images/fries.jpg" alt=""><h3>Fries</h3><span>from ₹89</span></button>
+          <button class="cat-card reveal" data-go="shakes"><img src="images/shake.jpg" alt=""><h3>Shakes</h3><span>from ₹99</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFERS -->
+    <section class="section offers" id="offers">
+      <div class="container">
+        <div class="section-head light">
+          <span class="eyebrow">Har ghante kuch naya</span>
+          <h2>Everyday Hourly Offers</h2>
+          <p>Come at the right time and save. The current offer is highlighted.</p>
+        </div>
+        <ul class="offer-list" id="offerGrid"></ul>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Food &amp; Drinks</span>
+          <h2>Our Menu</h2>
+        </div>
+
+        <div class="menu-toolbar">
+          <div class="switch" role="group" aria-label="Menu type">
+            <button class="active" data-type="food">🍔 Food</button>
+            <button data-type="drinks">🥤 Drinks</button>
+          </div>
+          <input type="search" id="search" placeholder="Search: paneer, mango, coffee…" aria-label="Search the menu">
+        </div>
+
+        <div class="chips" id="chips"></div>
+        <div class="menu-grid" id="menuGrid"></div>
+        <p class="no-result" id="noResult" hidden>Nothing found. Try another name.</p>
+      </div>
+    </section>
+
+    <div class="drinks-strip">
+      <img src="images/drinks.jpg" alt="Illustration of coffees, shakes and mocktails">
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Why people love us</span>
+          <h2>A cosy corner for everyone</h2>
+          <p>Casual, cozy and trendy. Good for solo dining, laptop work, college gangs and family outings. Proudly women-owned.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature reveal"><i>🎶</i><h3>Vibe</h3><p>Live music, live performances and sport. Casual, quiet and trendy.</p></article>
+          <article class="feature reveal"><i>🍽️</i><h3>Dining</h3><p>Breakfast, brunch, lunch, dinner and dessert with table service.</p></article>
+          <article class="feature reveal"><i>👨‍👩‍👧</i><h3>Family friendly</h3><p>Good for kids, with a kids' menu and high chairs.</p></article>
+          <article class="feature reveal"><i>💻</i><h3>Work &amp; chill</h3><p>Free Wi-Fi and comfy seating. Good for working on a laptop.</p></article>
+          <article class="feature reveal"><i>🐶</i><h3>Pets welcome</h3><p>Dogs are allowed both inside and outside.</p></article>
+          <article class="feature reveal"><i>🤝</i><h3>Everyone's welcome</h3><p>LGBTQ+ friendly with gender-neutral toilets. Great for groups.</p></article>
+          <article class="feature reveal"><i>🅿️</i><h3>Easy parking</h3><p>Plenty of free parking, both lot and street.</p></article>
+          <article class="feature reveal"><i>💳</i><h3>Easy payments</h3><p>Credit cards, debit cards and Google Pay.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT -->
+    <section class="section visit" id="visit">
+      <div class="container visit-box">
+        <img src="images/dessert.jpg" alt="" class="visit-img">
+        <div>
+          <h2>Come hungry, leave happy</h2>
+          <p>We accept reservations. Dine in, take away, or get it delivered with no-contact delivery.</p>
+          <div class="hero-actions">
+            <a class="btn btn-dark" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Cheesy+Crazy+Cafe">📍 Get Directions</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <h3>🧀 Cheesy Crazy Cafe</h3>
+      <p>Happiness Inside</p>
+      <p class="small">© <span id="year"></span> Cheesy Crazy Cafe. Prices and offers may change.</p>
+    </div>
+  </footer>
+
+  <script src="menu-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
